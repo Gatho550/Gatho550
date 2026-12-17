@@ -43,7 +43,8 @@ No existen pagos obligatorios, funciones exclusivas ni beneficios especiales por
 ### 📬 Contact
 
 - GitHub: https://github.com/Gatho550
-- Contacto: abre un **Issue** en cualquiera de mis repositorios.
+- Contacto: gatho550.contact@gmail.com
+- Sugerencias y reportes: abre un **Issue** en cualquiera de mis repositorios.
 
 ---
 
